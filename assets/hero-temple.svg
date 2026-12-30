@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="Templo egípcio ao pôr do sol">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9e7bd"/><stop offset=".55" stop-color="#f0c98a"/><stop offset="1" stop-color="#d99a55"/></linearGradient>
+<linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8cf9e"/><stop offset="1" stop-color="#c69a5b"/></linearGradient></defs>
+<rect width="1200" height="520" fill="url(#sky)"/>
+<circle cx="600" cy="150" r="62" fill="#fff3cf"/><circle cx="600" cy="150" r="86" fill="none" stroke="#a87b2a" stroke-width="3" opacity=".55"/>
+<g fill="#8c5a24"><path d="M470 150 Q600 95 730 150 Q640 128 600 140 Q560 128 470 150Z"/><path d="M455 168 Q600 118 745 168 Q635 148 600 158 Q565 148 455 168Z" opacity=".75"/></g>
+<g fill="#b98a4e"><path d="M60 430 L300 250 L540 430Z"/><path d="M700 430 L900 285 L1100 430Z"/></g>
+<g fill="#a1763f"><path d="M300 250 L540 430 L300 430Z" opacity=".65"/><path d="M900 285 L1100 430 L900 430Z" opacity=".65"/></g>
+<rect y="425" width="1200" height="95" fill="url(#sand)"/>
+<g><rect x="470" y="300" width="260" height="130" fill="#e3c48d" stroke="#8c5a24" stroke-width="3"/>
+<path d="M450 300 L750 300 L720 262 L480 262Z" fill="#cfa96a" stroke="#8c5a24" stroke-width="3"/>
+<rect x="565" y="335" width="70" height="95" fill="#5d3d17"/>
+<g fill="#8c5a24"><rect x="495" y="320" width="16" height="110"/><rect x="530" y="320" width="16" height="110"/><rect x="655" y="320" width="16" height="110"/><rect x="690" y="320" width="16" height="110"/></g>
+<text x="600" y="292" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#5d3d17" letter-spacing="6">☥ 𓂀 ☥</text></g>
+<g fill="#7d5a16" opacity=".8"><circle cx="180" cy="110" r="3"/><circle cx="1020" cy="90" r="3"/><circle cx="920" cy="150" r="2.5"/><circle cx="270" cy="160" r="2.5"/></g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Ankh dourado">
+<defs><radialGradient id="g" cx=".5" cy=".5" r=".8"><stop offset="0" stop-color="#fdf6e0"/><stop offset="1" stop-color="#ecd7a8"/></radialGradient></defs>
+<rect width="1200" height="360" fill="url(#g)"/>
+<g fill="none" stroke="#a87b2a" stroke-width="3"><circle cx="600" cy="180" r="140"/><circle cx="600" cy="180" r="112" stroke-dasharray="4 10"/></g>
+<text x="600" y="248" font-size="190" fill="#8c5a24" text-anchor="middle">☥</text>
+<g fill="#8c5a24"><circle cx="300" cy="90" r="4"/><circle cx="900" cy="90" r="4"/><circle cx="300" cy="275" r="4"/><circle cx="900" cy="275" r="4"/></g></svg>

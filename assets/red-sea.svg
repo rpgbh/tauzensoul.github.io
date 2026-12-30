@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Travessia do Mar Vermelho">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dcae"/><stop offset="1" stop-color="#e8a56b"/></linearGradient></defs>
+<rect width="1200" height="360" fill="url(#s)"/><circle cx="600" cy="105" r="52" fill="#fff3cf"/>
+<path d="M0 360 L0 190 Q260 150 470 300 L520 360Z" fill="#8c3b1f"/>
+<path d="M1200 360 L1200 190 Q940 150 730 300 L680 360Z" fill="#7a2f18"/>
+<path d="M470 360 L565 235 L635 235 L730 360Z" fill="#f3e0b8"/>
+<g stroke="#a87b2a" stroke-width="3" fill="none" opacity=".8"><path d="M60 230 q60-22 120 0"/><path d="M1020 230 q60-22 120 0"/></g></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Abóbada celeste">
+<defs><radialGradient id="n" cx=".5" cy=".45" r=".85"><stop offset="0" stop-color="#3b4a7a"/><stop offset="1" stop-color="#141c38"/></radialGradient></defs>
+<rect width="800" height="500" fill="url(#n)"/>
+<g fill="#f6eedb"><circle cx="110" cy="80" r="2.5"/><circle cx="240" cy="50" r="2"/><circle cx="660" cy="70" r="2.5"/><circle cx="720" cy="180" r="2"/><circle cx="80" cy="300" r="2"/><circle cx="700" cy="380" r="2.5"/><circle cx="150" cy="420" r="2"/><circle cx="560" cy="440" r="2"/></g>
+<g fill="none" stroke="#d8b96a" stroke-width="2.5"><circle cx="400" cy="250" r="185"/><circle cx="400" cy="250" r="140"/><circle cx="400" cy="250" r="62"/></g>
+<g stroke="#d8b96a" stroke-width="1.6"><path d="M400 65v370M215 250h370M269 119l262 262M531 119L269 381"/></g>
+<g font-size="30" fill="#f0d48a" text-anchor="middle"><text x="400" y="100">♈</text><text x="540" y="155">♌</text><text x="575" y="262">♏</text><text x="400" y="428">♒</text><text x="225" y="262">♉</text><text x="262" y="155">♎</text></g>
+<circle cx="400" cy="250" r="34" fill="#f2c14e"/><path d="M455 205a42 42 0 1 0 28 72 52 52 0 1 1-28-72Z" fill="#f6eedb" transform="translate(-18,-6) scale(.82) translate(90,40)"/>
+</svg>
